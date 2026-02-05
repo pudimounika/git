@@ -1,0 +1,11 @@
+git push -u origin main --> 
+git push   → upload commits
+origin     → remote repo name
+main       → branch name
+-u         → remember this connection
+Pushes your code to GitHub
+Links your local branch to the remote branch
+git branch -M main --> 
+-M = force rename
+main = new branch name
+older git hub used master current git hub now uses main
